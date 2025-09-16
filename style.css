@@ -1,0 +1,49 @@
+h2 {
+    text-align: center;
+    color: #fff;
+}
+
+    
+body {
+    font-family: Arial, sans-serif; 
+    padding: 20px; 
+    background-color: #000;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+canvas {
+    margin: 20px 0; 
+    max-width: 600px;
+    width: 100%;
+    border-radius: 25px;
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.4);
+    align-items: center;
+    justify-content: center;
+}
+
+button#atualizar {
+    padding: 12px 24px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: #000; /* fundo preto */
+    color: #fff;            /* texto branco */
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 0 12px rgba(255, 255, 255, 0.4); /* sombra branca suave */
+    transition: all 0.3s ease;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;      /* centraliza */
+}
+
+button#atualizar:hover {
+    background-color: #000000;              /* fundo branco neon */
+    color: #ffffff;                      /* texto neon */
+    box-shadow: 0 0 20px #ff7300fb; /* glow neon */
+}
